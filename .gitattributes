@@ -1,0 +1,19 @@
+# Keep public text deterministic across Windows, macOS and Linux.
+* text=auto eol=lf
+
+# Binary and opaque delivery assets must preserve their original bytes.
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.gif -text
+*.webp -text
+*.ico -text
+*.pdf -text
+*.zip -text
+*.tgz -text
+*.gz -text
+*.7z -text
+*.woff -text
+*.woff2 -text
+*.ttf -text
+*.aqf -text
